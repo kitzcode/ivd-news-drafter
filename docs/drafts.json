@@ -1,36 +1,76 @@
 {
-  "generated": "2026-11-23",
-  "count": 3,
+  "generated": "2026-12-01",
+  "count": 7,
   "drafts": [
     {
-      "title": "Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23692/product-specific-guidances-draft-and-revised-draft-guidances-for-industry-availability",
-      "why": "",
-      "confidence": "low",
-      "summary": "FDA announced the availability of new draft and revised draft product-specific guidances for industry. These guidances provide recommendations on designing bioequivalence studies to support abbreviated new drug applications (ANDAs). The process follows the framework FDA established back in 2010 for making product-specific guidances publicly available.",
-      "draft": "FDA dropped another batch of draft product-specific guidances this week, the ones that spell out how bioequivalence studies should be designed for specific products when you're filing an ANDA.\n\nNot the flashiest regulatory update, but if you work in generics development or CMC, these matter. The recommendations are pretty granular (study design, endpoints, that kind of thing), and getting them wrong early is expensive.\n\nI mainly flagged it because it's easy to miss a new batch in the Federal Register noise. Worth a scan if any of your products are in scope.",
+      "title": "FDA 510(k): TRUE METRIX GO Self Monitoring Blood Glucose System; TRUE METRIX Self Monitoring Blood Glucose System",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262873",
+      "why": "Blood glucose self-monitoring IVD device; direct CLIA/POC relevance",
+      "confidence": "high",
+      "summary": "FDA 510(k) clearance issued to Trividia Health, Inc. for the TRUE METRIX GO Self Monitoring Blood Glucose System and TRUE METRIX Self Monitoring Blood Glucose System. Clearance number K262873, under the Clinical Chemistry panel.",
+      "draft": "The TRUE METRIX GO and TRUE METRIX blood glucose systems just got 510(k) clearance (K262873, Trividia Health). Self-monitoring BGMS devices are a pretty crowded space, so I always find it interesting to see what's still moving through the Clinical Chemistry panel. No big surprises here, just the normal machinery of the FDA process doing its thing. I work adjacent to this stuff and still find myself double-checking which panel a device lands in.",
+      "source_date": "2026-11-17"
+    },
+    {
+      "title": "FDA 510(k): Eversense 365 Continuous Glucose Monitoring (CGM) System",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263888",
+      "why": "Continuous glucose monitoring system; important POC/wearable diagnostic technology",
+      "confidence": "high",
+      "summary": "FDA granted 510(k) clearance to Senseonics, Incorporated for the Eversense 365 Continuous Glucose Monitoring (CGM) System. The clearance falls under the Clinical Chemistry panel. The 510(k) number is K263888.",
+      "draft": "The Eversense 365 CGM just got 510(k) clearance (K263888, Senseonics). What catches my eye working in diagnostics: 365 days is a long sensor wear claim. Most of the CGM space is still operating in the 10-15 day range, so if the real-world performance holds up, that's a pretty different patient experience. Fewer insertions, fewer calibration headaches, maybe better adherence. I'm curious how the post-market data looks once it's actually in use.",
       "source_date": "2026-11-20"
     },
     {
-      "title": "Revocation of the Color Additive Listing for Use of Orange B on Casings or Surfaces of Frankfurters and Sausages; Confirmation of Effective Date",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23112/revocation-of-the-color-additive-listing-for-use-of-orange-b-on-casings-or-surfaces-of-frankfurters",
-      "why": "",
-      "confidence": "low",
-      "summary": "FDA has confirmed the effective date of September 8, 2026, for a rule revoking the approval of Orange B, a color additive that had been permitted for use on the casings or surfaces of frankfurters and sausages. The final order was published in the Federal Register on July 23, 2026.",
-      "draft": "FDA confirmed the revocation of Orange B as a permitted color additive for frankfurter and sausage casings, effective September 8, 2026.\n\nI'll be honest, I had no idea Orange B was a thing that existed and was used on hot dog casings. Apparently it was, and now it isn't.\n\nNot a dramatic story, just a quiet regulatory housekeeping item that I noticed while keeping tabs on food additive listings. (The kind of thing you start tracking when your work touches product labeling and ingredient data, and then you can't stop.)",
-      "source_date": "2026-11-13"
+      "title": "FDA 510(k): Immunoglobulin Isotypes (GAM) for the EXENT Analyser",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261143",
+      "why": "Immunology panel analyzer assay; core in vitro diagnostic application",
+      "confidence": "high",
+      "summary": "The Binding Site Group received FDA 510(k) clearance for an immunoglobulin isotypes (GAM) test panel running on their EXENT analyser. This is an immunology panel submission, cleared under the standard 510(k) pathway.",
+      "draft": "The Binding Site Group just got 510(k) clearance for an immunoglobulin isotypes (GAM) panel on the EXENT analyser. IgG, IgA, IgM quantification is pretty foundational immunology work, so I'm mostly just noting it as someone who watches this space. Clearances like this don't always make noise, but they show up eventually in what labs are running samples on. Filing it away.",
+      "source_date": "2026-11-20"
     },
     {
-      "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
-      "why": "",
-      "confidence": "low",
-      "summary": "CMS published its final rule for CY 2027 physician fee schedule and related Medicare Part B payment policies. It covers updates to how physicians and labs are paid, Medicare Shared Savings Program rules, Quality Payment Program changes, and codification of Inflation Reduction Act provisions, among other policy areas.",
-      "draft": "The CY 2027 Physician Fee Schedule final rule dropped. It's a broad one: payment updates across Part B, lab fee schedule changes, Medicare Shared Savings Program requirements, Quality Payment Program updates, interoperability program policies, and more IRA codification.\n\nI work adjacent to the clinical lab and diagnostics side of this, so the Clinical Laboratory Fee Schedule section is usually where I start. (Then I spend a while figuring out what actually changed versus what just got reorganized.)\n\nFederal Register PDFs remain a true test of patience.",
-      "source_date": "2026-11-09"
+      "title": "FDA 510(k): AllTest RSV Rapid Test",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262942",
+      "why": "RSV rapid test; POC respiratory pathogen detection",
+      "confidence": "high",
+      "summary": "FDA granted 510(k) clearance (K262942) to Hangzhou AllTest Biotech Co., Ltd. for an RSV rapid test, listed under the Microbiology panel.",
+      "draft": "Another RSV rapid test through 510(k) clearance. This one from Hangzhou AllTest Biotech (K262942, Microbiology panel). I track these partly out of habit, partly because the RSV diagnostics space has gotten genuinely crowded and it's interesting to watch what keeps getting cleared. Not a lot to say about this one specifically without digging into the submission, which I haven't done. Just noticed it in the feed.",
+      "source_date": "2026-11-20"
+    },
+    {
+      "title": "FDA 510(k): HardyDisk AST Cefepime/Zidebactam 30/30\u00b5g (FPZ60)",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263529",
+      "why": "Microbiology susceptibility testing disk; laboratory diagnostic method",
+      "confidence": "high",
+      "summary": "FDA 510(k) clearance for Hardy Diagnostics' HardyDisk AST Cefepime/Zidebactam 30/30\u00b5g (FPZ60), a antimicrobial susceptibility testing disk combination, cleared under the microbiology panel. Device number K263529.",
+      "draft": "A new 510(k) just cleared for Hardy Diagnostics: an AST disk combining cefepime and zidebactam (K263529). Cefepime/zidebactam is one of the newer beta-lactam/beta-lactamase inhibitor combos being watched for resistant gram-negatives, so it's interesting to see disk diffusion format moving through clearance. Susceptibility testing for these agents matters a lot for how clinicians actually use them. I mostly notice these because I work adjacent to the lab side of things and try to keep track of what's coming through. Not claiming to know what it means for adoption timelines. Just flagging it exists now.",
+      "source_date": "2026-11-18"
+    },
+    {
+      "title": "FDA 510(k): PGDx elio tissue complete (A0320100)",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263786",
+      "why": "Genomic cancer diagnostic panel; significant molecular IVD application",
+      "confidence": "high",
+      "summary": "FDA 510(k) clearance issued to Personal Genome Diagnostics, Inc. for the PGDx elio tissue complete, a pathology panel (K263786). No additional clinical or technical details are provided in the source.",
+      "draft": "PGDx elio tissue complete just got 510(k) clearance (K263786, pathology panel). Personal Genome Diagnostics has been in the tissue NGS space for a while, so this one was on my radar.\n\nNot much in the clearance record itself beyond the classification, which is pretty normal at this stage. The details that actually matter (what genes, what claims, what sample types) tend to live in the summary of safety and effectiveness, when it's posted.\n\nAdding it to the list of things to read more carefully when that shows up.",
+      "source_date": "2026-11-20"
+    },
+    {
+      "title": "FDA 510(k): VINScreen Urine Drug Test Dip Card; VINScreen Urine Drug Home Test Dip Card",
+      "source": "openFDA 510(k)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263350",
+      "why": "Urine drug test including home test format; POC toxicology screening device",
+      "confidence": "high",
+      "summary": "FDA granted 510(k) clearance (K263350) to Advin Biotech, Inc. for the VINScreen Urine Drug Test Dip Card and VINScreen Urine Drug Home Test Dip Card, both in the Clinical Toxicology panel.",
+      "draft": "A new 510(k) clearance crossed my feed: Advin Biotech's VINScreen urine drug test dip card, in both a clinical and a home-use version (K263350, Clinical Toxicology panel).\n\nWhat I always find interesting with these is the home-use version. The device is essentially the same, but the labeling, instructions, and risk considerations have to work for someone opening the package at their kitchen table with no training. That's a different problem than the clinical one, even if the strip looks identical.\n\nAnother dip card in the world. The 510(k) database just quietly keeps filling up.",
+      "source_date": "2026-11-20"
     }
   ]
 }
